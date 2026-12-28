@@ -12,6 +12,7 @@ import {
   PermissionFlagsBits
 } from 'discord.js';
 import { db } from './database/db.js';
+import { startBackupScheduler } from './services/backupService.js';
 import { queuePollRender, closePoll, restoreActivePolls } from './services/pollManager.js';
 import { verifyIgdbConnection } from './services/gameSearch.js';
 import { verifySteamKey } from './services/steamLibrary.js';
@@ -63,6 +64,7 @@ client.once(Events.ClientReady, async (readyClient) => {
   console.log(`🤖 Online como ${readyClient.user.tag}`);
   readyClient.user.setActivity('/help para ver comandos', { type: ActivityType.Listening });
   restoreActivePolls(readyClient);
+  startBackupScheduler();
   verifySteamKey();
   await verifyIgdbConnection();
 });
