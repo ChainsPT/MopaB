@@ -1,0 +1,5 @@
+DISPLAY_NAME=MopaB
+MAIN=src/index.js
+MEMORY=512
+VERSION=recommended
+AUTORESTART=true
