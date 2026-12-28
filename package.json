@@ -1,0 +1,21 @@
+{
+  "name": "mopab",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "deploy": "node src/deploy-commands.js",
+    "start": "node src/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "better-sqlite3": "^13.2.0",
+    "discord.js": "^14.29.0",
+    "dotenv": "^18.0.10",
+    "node-cron": "^4.6.2"
+  }
+}
