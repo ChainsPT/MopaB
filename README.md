@@ -1,5 +1,11 @@
 # MopaB - Bot Discord para Comunidades Gaming e Streams
 
+## Convidar o MopaB para o teu Servidor
+
+**[➕ Adicionar MopaB ao Discord](https://discord.com/oauth2/authorize?client_id=1587103981241634988&permissions=275146427392&integration_type=0&scope=bot+applications.commands)**
+
+> *Depois de adicionar o bot, coloca o cargo **MopaB** acima dos cargos que quiseres usar em botões de auto-cargo e corre `/help` no servidor.*
+
 Bot modular desenvolvido em **Node.js (discord.js v14)** e **SQLite** para gerir votações de jogos, sugestões da comunidade, cruzamento de bibliotecas Steam/Epic e anúncios visuais com auto-cargos. Funciona automaticamente em múltiplos servidores.
 
 ## Funcionalidades
