@@ -22,7 +22,6 @@ export const data = new SlashCommandBuilder()
 export async function execute(interaction) {
   const pageKey = interaction.options.getString('seccao') || 'home';
   return interaction.reply({
-    ...buildHelpPayload(pageKey, interaction.client),
-    flags: MessageFlags.Ephemeral
+    ...buildHelpPayload(pageKey, interaction.client)
   });
 }
